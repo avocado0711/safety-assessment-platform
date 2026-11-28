@@ -1,0 +1,29 @@
+# Local runtime data and generated passwords
+data/**
+!data/.gitkeep
+
+# The original local-only credential sheet
+初始账号与密码.txt
+
+# Runtime and test artifacts
+node_modules/
+shots/
+.taste-skill/
+*.log
+.DS_Store
+Thumbs.db
+
+# Environment overrides
+.env
+.env.*
+!.env.example
+
+# Keep only runtime design files from the bundled asset kit
+public/assets/*
+!public/assets/system.css
+!public/assets/motion/
+public/assets/motion/*
+!public/assets/motion/motion.css
+!public/assets/icons/
+public/assets/icons/*
+!public/assets/icons/favicon.svg

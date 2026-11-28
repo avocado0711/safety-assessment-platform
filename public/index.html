@@ -1,0 +1,687 @@
+<!doctype html>
+<html
+  lang="zh-CN"
+  data-type="software"
+  data-radius="soft"
+  data-buttons="solid"
+  data-motion="on"
+>
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>安全生产检查考核平台：评分与整改闭环</title>
+    <meta
+      name="description"
+      content="用于广安置业所属公司安全生产评分、问题整改、照片上传和审核销项的网页工作台。"
+    />
+    <meta name="page-type" content="software" />
+    <meta name="site-kind" content="software" />
+    <meta name="theme-color" content="#eef0f3" />
+    <meta property="og:title" content="安全生产检查考核平台" />
+    <meta
+      property="og:description"
+      content="评分、整改措施、照片证据和审核销项集中管理。"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/share.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/assets/icons/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/system.css" />
+    <link rel="stylesheet" href="/assets/motion/motion.css" />
+    <link rel="stylesheet" href="/styles.css?v=20261128-3" />
+  </head>
+  <body>
+    <a class="skip-link" href="#login-view">跳到主要内容</a>
+
+    <div id="login-view" class="login-shell">
+      <section class="login-visual" aria-labelledby="login-title">
+        <div class="login-topbar">
+          <div class="login-brand">
+            <span class="brand-mark" aria-hidden="true">安</span>
+            <span>广安置业</span>
+          </div>
+          <span class="login-system-tag">HSE CONTROL / 2026</span>
+        </div>
+        <div class="login-copy" data-enter>
+          <p class="eyebrow">年度安全生产考核 · 整改闭环管理</p>
+          <h1 id="login-title">
+            <span>安全生产检查</span>
+            <span>考核平台</span>
+          </h1>
+          <p class="login-lead">
+            统一检查口径，记录评分依据，跟踪企业整改，并通过照片与审核完成闭环销项。
+          </p>
+          <div class="login-facts" aria-label="考核概况">
+            <div>
+              <strong>6</strong>
+              <span>家所属公司</span>
+            </div>
+            <div>
+              <strong>12</strong>
+              <span>分基础考核</span>
+            </div>
+            <div>
+              <strong>10</strong>
+              <span>分制最终结果</span>
+            </div>
+          </div>
+        </div>
+        <div class="login-preview" aria-hidden="true">
+          <div class="preview-window">
+            <div class="preview-bar">
+              <span></span><span></span><span></span>
+              <b>2026 安全考核闭环</b>
+              <em>年度控制台</em>
+            </div>
+            <div class="preview-process">
+              <div class="preview-process-head">
+                <span>流程总览</span>
+                <strong>检查、整改、审核统一留痕</strong>
+              </div>
+              <div class="preview-flow">
+                <div class="preview-flow-step is-active">
+                  <span>01</span>
+                  <strong>检查评分</strong>
+                  <small>6 项标准 · 依据留档</small>
+                </div>
+                <div class="preview-line"></div>
+                <div class="preview-flow-step">
+                  <span>02</span>
+                  <strong>企业整改</strong>
+                  <small>措施、责任、期限</small>
+                </div>
+                <div class="preview-line"></div>
+                <div class="preview-flow-step">
+                  <span>03</span>
+                  <strong>证据审核</strong>
+                  <small>照片与材料核验</small>
+                </div>
+                <div class="preview-line"></div>
+                <div class="preview-flow-step">
+                  <span>04</span>
+                  <strong>闭环销项</strong>
+                  <small>问题归档与分析</small>
+                </div>
+              </div>
+              <div class="preview-footer">
+                <span>评分依据</span>
+                <span>整改责任</span>
+                <span>影像留证</span>
+                <span>审核结论</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="login-panel" aria-labelledby="login-form-title">
+        <form id="login-form" class="login-form" novalidate>
+          <div class="login-form-head">
+            <div class="login-form-seal">内部授权访问</div>
+            <p class="eyebrow">安全考核工作台</p>
+            <h2 id="login-form-title">进入工作台</h2>
+            <p class="form-intro">
+              集团管理员、检查人员和企业账户使用各自的账号登录。
+            </p>
+          </div>
+          <div class="field">
+            <label for="login-username">账号</label>
+            <input
+              id="login-username"
+              name="username"
+              type="text"
+              autocomplete="username"
+              spellcheck="false"
+              required
+            />
+            <p class="field-error" id="login-username-error"></p>
+          </div>
+          <div class="field">
+            <label for="login-password">密码</label>
+            <input
+              id="login-password"
+              name="password"
+              type="password"
+              autocomplete="current-password"
+              required
+            />
+            <p class="field-error" id="login-password-error"></p>
+          </div>
+          <button class="btn btn--primary login-submit" type="submit">
+            登录工作台
+          </button>
+          <p id="login-status" class="form-status" role="status"></p>
+          <div class="login-security">
+            <span>账号独立授权</span>
+            <span>企业数据隔离</span>
+            <span>操作过程留痕</span>
+          </div>
+          <p class="login-note">首次登录后请按提示修改初始密码。</p>
+        </form>
+      </section>
+    </div>
+
+    <div id="app-view" class="app-shell" hidden>
+      <header class="app-header">
+        <div class="app-header-inner">
+          <button
+            class="menu-button"
+            id="menu-button"
+            type="button"
+            aria-expanded="false"
+            aria-controls="app-sidebar"
+            aria-label="打开功能菜单"
+          >
+            <span></span><span></span><span></span>
+          </button>
+          <button class="app-brand" type="button" data-view-link="dashboard">
+            <span class="brand-mark" aria-hidden="true">安</span>
+            <span class="app-brand-copy">
+              <strong>安全生产检查考核平台</strong>
+              <small>广安置业 · 2026</small>
+            </span>
+          </button>
+          <div class="header-user">
+            <div class="user-copy">
+              <strong id="header-user-name">用户</strong>
+              <span id="header-user-role">角色</span>
+            </div>
+            <button class="btn btn--secondary btn--small" id="logout-button" type="button">
+              退出登录
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <aside class="app-sidebar" id="app-sidebar" aria-label="功能菜单">
+        <div class="company-context">
+          <span>当前范围</span>
+          <strong id="scope-label">全部公司</strong>
+        </div>
+        <nav class="app-nav">
+          <div class="nav-group">
+            <span class="nav-group-label">考核工作</span>
+            <button class="nav-item is-active" type="button" data-view-link="dashboard">
+              <span class="nav-icon" aria-hidden="true">总</span>
+              <span>考核总览</span>
+            </button>
+            <button class="nav-item" type="button" data-view-link="standards">
+              <span class="nav-icon" aria-hidden="true">标</span>
+              <span>考核标准</span>
+            </button>
+            <button class="nav-item" type="button" data-view-link="assessment">
+              <span class="nav-icon" aria-hidden="true">评</span>
+              <span>评分录入</span>
+            </button>
+            <button class="nav-item" type="button" data-view-link="remediation">
+              <span class="nav-icon" aria-hidden="true">改</span>
+              <span>整改闭环</span>
+            </button>
+          </div>
+          <div class="nav-group">
+            <span class="nav-group-label">分析输出</span>
+            <button class="nav-item" type="button" data-view-link="analysis">
+              <span class="nav-icon" aria-hidden="true">析</span>
+              <span>问题分析</span>
+            </button>
+            <button class="nav-item" type="button" data-view-link="issues">
+              <span class="nav-icon" aria-hidden="true">图</span>
+              <span>问题图册</span>
+            </button>
+          </div>
+          <div class="nav-group">
+            <span class="nav-group-label">系统管理</span>
+            <button class="nav-item" type="button" data-view-link="users" data-admin-only hidden>
+              <span class="nav-icon" aria-hidden="true">户</span>
+              <span>账户管理</span>
+            </button>
+            <button class="nav-item" type="button" data-view-link="password">
+              <span class="nav-icon" aria-hidden="true">密</span>
+              <span>修改密码</span>
+            </button>
+          </div>
+        </nav>
+        <div class="sidebar-note">
+          <strong>数据说明</strong>
+          <p>未评分的条目保持待录入状态，不按满分计算。</p>
+        </div>
+      </aside>
+
+      <div class="app-main" id="app-main" role="main" tabindex="-1">
+        <section class="view" id="view-dashboard" data-view="dashboard">
+          <div class="view-head">
+            <div>
+              <p class="eyebrow">2026年度</p>
+              <h1>考核总览</h1>
+              <p>查看各公司评分进度、问题数量和整改闭环状态。</p>
+            </div>
+            <div class="head-actions">
+              <button class="btn btn--secondary" type="button" id="refresh-dashboard">
+                刷新数据
+              </button>
+              <button class="btn btn--primary" type="button" data-export="assessment">
+                导出评分表
+              </button>
+            </div>
+          </div>
+          <div class="kpi-grid" id="dashboard-kpis"></div>
+          <div class="dashboard-grid">
+            <section class="panel panel--ranking">
+              <div class="panel-head">
+                <div>
+                  <h2>公司得分</h2>
+                  <p>只对完成全部6项评分的公司显示最终得分。</p>
+                </div>
+              </div>
+              <div id="ranking-list" class="ranking-list"></div>
+            </section>
+            <section class="panel panel--progress">
+              <div class="panel-head">
+                <div>
+                  <h2>评分进度</h2>
+                  <p>完成率和问题数量同步更新。</p>
+                </div>
+              </div>
+              <div id="company-progress" class="company-progress"></div>
+            </section>
+          </div>
+        </section>
+
+        <section class="view" id="view-standards" data-view="standards" hidden>
+          <div class="view-head">
+            <div>
+              <p class="eyebrow">检查依据</p>
+              <h1>考核标准</h1>
+              <p>按6个检查内容查阅分值、检查要求、细分扣分口径和验收材料。</p>
+            </div>
+            <div class="head-actions">
+              <button class="btn btn--secondary" type="button" id="print-standards">
+                打印标准
+              </button>
+            </div>
+          </div>
+          <div class="standards-layout">
+            <aside class="standards-index panel">
+              <div class="standards-index-head">
+                <h2>快速查找</h2>
+                <p>点击条目直接定位。</p>
+              </div>
+              <div class="field standards-search">
+                <label for="standards-search">搜索标准</label>
+                <input
+                  id="standards-search"
+                  type="search"
+                  placeholder="如：培训、台账、责任书"
+                />
+              </div>
+              <div class="standards-search-actions">
+                <button class="btn btn--primary btn--small" type="button" id="standards-search-button">
+                  查找标准
+                </button>
+                <button class="btn btn--secondary btn--small" type="button" id="standards-clear-search">
+                  清除
+                </button>
+              </div>
+              <p
+                class="standards-search-status"
+                id="standards-search-status"
+                role="status"
+              >
+                显示全部6项标准
+              </p>
+              <nav id="standards-toc" class="standards-toc" aria-label="考核标准目录"></nav>
+              <div class="standards-rule">
+                <span>计分规则</span>
+                <p>每项基础分2分，条目得分不低于0；6项合计12分，再换算为10分制。</p>
+              </div>
+            </aside>
+            <div class="standards-main">
+              <div class="standards-intro">
+                <div>
+                  <span>2026年度</span>
+                  <strong>安全生产检查考核</strong>
+                </div>
+                <div>
+                  <strong>6</strong>
+                  <span>检查内容</span>
+                </div>
+                <div>
+                  <strong>2分</strong>
+                  <span>单项基础分</span>
+                </div>
+                <div>
+                  <strong>12→10</strong>
+                  <span>分制换算</span>
+                </div>
+              </div>
+              <div id="standards-list" class="standards-list"></div>
+              <p class="standards-source">
+                依据《2026年安全生产检查考核表》及“具体扣分标准”整理。其他不符合要求的情况可按实际情况酌情扣分。
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="view" id="view-assessment" data-view="assessment" hidden>
+          <div class="view-head">
+            <div>
+              <p class="eyebrow">检查工作台</p>
+              <h1>评分录入</h1>
+              <p>填写问题描述和扣分，系统自动计算条目得分与10分制结果。</p>
+            </div>
+            <div class="head-actions">
+              <button class="btn btn--primary" type="button" id="save-assessment">
+                保存评分
+              </button>
+            </div>
+          </div>
+          <section class="workbench-bar">
+            <div class="field">
+              <label for="assessment-company">检查公司</label>
+              <select id="assessment-company"></select>
+            </div>
+            <div class="score-strip" id="assessment-summary">
+              <div><span>完成进度</span><strong>0 / 6</strong></div>
+              <div><span>原始得分</span><strong>0.00 / 12</strong></div>
+              <div><span>最终得分</span><strong>待完成</strong></div>
+            </div>
+          </section>
+          <div id="assessment-list" class="assessment-list"></div>
+        </section>
+
+        <section class="view" id="view-remediation" data-view="remediation" hidden>
+          <div class="view-head">
+            <div>
+              <p class="eyebrow">整改工作区</p>
+              <h1>整改闭环</h1>
+              <p>企业完善措施和证据后提交，检查人员审核通过或退回。</p>
+            </div>
+            <div class="head-actions">
+              <button class="btn btn--secondary" type="button" data-export="remediation">
+                导出整改台账
+              </button>
+            </div>
+          </div>
+          <section class="filter-bar" aria-label="整改筛选">
+            <div class="field" id="remediation-company-field">
+              <label for="remediation-company">公司</label>
+              <select id="remediation-company">
+                <option value="">全部公司</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="remediation-status">状态</label>
+              <select id="remediation-status">
+                <option value="">全部状态</option>
+                <option value="pending_company">待企业填报</option>
+                <option value="submitted">待审核</option>
+                <option value="returned">已退回</option>
+                <option value="approved">已通过</option>
+              </select>
+            </div>
+            <button class="btn btn--secondary" type="button" id="refresh-remediations">
+              刷新整改单
+            </button>
+          </section>
+          <div id="remediation-list" class="remediation-list"></div>
+        </section>
+
+        <section class="view" id="view-analysis" data-view="analysis" hidden>
+          <div class="view-head">
+            <div>
+              <p class="eyebrow">结果分析</p>
+              <h1>问题分析</h1>
+              <p>比较公司得分、检查项弱项和扣分集中方向。</p>
+            </div>
+            <div class="head-actions">
+              <button class="btn btn--primary" type="button" id="download-analysis">
+                下载分析图
+              </button>
+            </div>
+          </div>
+          <div class="analysis-grid">
+            <section class="panel analysis-panel">
+              <div class="panel-head">
+                <div>
+                  <h2>公司得分排名</h2>
+                  <p>最终得分按12分换算为10分制。</p>
+                </div>
+              </div>
+              <canvas
+                id="ranking-chart"
+                class="chart-canvas"
+                width="1120"
+                height="560"
+                role="img"
+                aria-label="各公司安全生产考核得分排名图"
+              ></canvas>
+            </section>
+            <section class="panel analysis-panel">
+              <div class="panel-head">
+                <div>
+                  <h2>公司—检查项热力图</h2>
+                  <p>颜色越深表示该项扣分越多，待评分项保持空白。</p>
+                </div>
+              </div>
+              <canvas
+                id="heatmap-chart"
+                class="chart-canvas"
+                width="1200"
+                height="540"
+                role="img"
+                aria-label="各公司六项安全检查得分热力图"
+              ></canvas>
+            </section>
+            <section class="panel analysis-panel analysis-panel--wide">
+              <div class="panel-head">
+                <div>
+                  <h2>扣分集中方向</h2>
+                  <p>按检查内容统计所有公司的合计扣分。</p>
+                </div>
+              </div>
+              <canvas
+                id="deduction-chart"
+                class="chart-canvas"
+                width="1200"
+                height="520"
+                role="img"
+                aria-label="各检查内容合计扣分分布图"
+              ></canvas>
+            </section>
+          </div>
+        </section>
+
+        <section class="view" id="view-issues" data-view="issues" hidden>
+          <div class="view-head">
+            <div>
+              <p class="eyebrow">问题记录</p>
+              <h1>问题图册</h1>
+              <p>将问题、扣分和整改措施生成适合汇报和转发的记录图片。</p>
+            </div>
+            <div class="head-actions">
+              <button class="btn btn--secondary" type="button" id="refresh-issues">
+                刷新问题
+              </button>
+            </div>
+          </div>
+          <div id="issue-list" class="issue-list"></div>
+        </section>
+
+        <section class="view" id="view-users" data-view="users" hidden>
+          <div class="view-head">
+            <div>
+              <p class="eyebrow">集团管理</p>
+              <h1>账户管理</h1>
+              <p>为企业创建独立账号，并在人员变动时重置临时密码。</p>
+            </div>
+          </div>
+          <div class="users-grid">
+            <section class="panel">
+              <div class="panel-head">
+                <div>
+                  <h2>创建账户</h2>
+                  <p>初始密码不能由管理员查看，用户首次登录后必须修改。</p>
+                </div>
+              </div>
+              <form id="create-user-form" class="stack-form">
+                <div class="field">
+                  <label for="new-user-name">显示名称</label>
+                  <input id="new-user-name" name="displayName" required />
+                </div>
+                <div class="field">
+                  <label for="new-user-username">登录账号</label>
+                  <input
+                    id="new-user-username"
+                    name="username"
+                    pattern="[a-z0-9_.-]{3,40}"
+                    spellcheck="false"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="new-user-password">初始密码</label>
+                  <input
+                    id="new-user-password"
+                    name="password"
+                    type="password"
+                    minlength="8"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="new-user-role">账户角色</label>
+                  <select id="new-user-role" name="role">
+                    <option value="company_user">企业填报人员</option>
+                    <option value="company_admin">企业管理员</option>
+                    <option value="inspector">检查人员</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="new-user-company">所属公司</label>
+                  <select id="new-user-company" name="companyId"></select>
+                </div>
+                <button class="btn btn--primary" type="submit">创建账户</button>
+                <p class="form-status" id="create-user-status" role="status"></p>
+              </form>
+            </section>
+            <section class="panel panel--user-table">
+              <div class="panel-head">
+                <div>
+                  <h2>现有账户</h2>
+                  <p>管理员可以重置临时密码，不能读取用户原密码。</p>
+                </div>
+              </div>
+              <div class="table-wrap">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>名称</th>
+                      <th>账号</th>
+                      <th>角色</th>
+                      <th>公司</th>
+                      <th>操作</th>
+                    </tr>
+                  </thead>
+                  <tbody id="users-table-body"></tbody>
+                </table>
+              </div>
+              <form id="reset-password-form" class="inline-reset" hidden>
+                <div>
+                  <strong>重置密码</strong>
+                  <p id="reset-user-label"></p>
+                </div>
+                <div class="field">
+                  <label for="reset-password-input">临时密码</label>
+                  <input
+                    id="reset-password-input"
+                    type="password"
+                    minlength="8"
+                    autocomplete="new-password"
+                    required
+                  />
+                </div>
+                <div class="inline-reset-actions">
+                  <button class="btn btn--primary" type="submit">确认重置</button>
+                  <button class="btn btn--secondary" type="button" id="cancel-reset">
+                    取消
+                  </button>
+                </div>
+              </form>
+            </section>
+          </div>
+        </section>
+
+        <section class="view" id="view-password" data-view="password" hidden>
+          <div class="password-page">
+            <div>
+              <p class="eyebrow">账户安全</p>
+              <h1 id="password-title">修改密码</h1>
+              <p id="password-intro">
+                首次登录需修改初始密码。新密码至少8位，且不能与当前密码相同。
+              </p>
+            </div>
+            <form id="password-form" class="stack-form password-form" novalidate>
+              <div class="field">
+                <label for="current-password">当前密码</label>
+                <input
+                  id="current-password"
+                  type="password"
+                  autocomplete="current-password"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label for="new-password">新密码</label>
+                <input
+                  id="new-password"
+                  type="password"
+                  autocomplete="new-password"
+                  minlength="8"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label for="confirm-password">再次输入新密码</label>
+                <input
+                  id="confirm-password"
+                  type="password"
+                  autocomplete="new-password"
+                  minlength="8"
+                  required
+                />
+              </div>
+              <button class="btn btn--primary" type="submit">保存新密码</button>
+              <p class="form-status" id="password-status" role="status"></p>
+              <button
+                class="btn btn--secondary"
+                type="button"
+                id="leave-password"
+                hidden
+              >
+                返回工作台
+              </button>
+            </form>
+          </div>
+        </section>
+
+        <footer class="app-footer">
+          <span>广安置业 · 2026年安全生产检查考核</span>
+          <span>数据保存在本机安全目录，企业账户仅能访问本公司数据。</span>
+        </footer>
+      </div>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <input id="evidence-file-input" type="file" accept="image/jpeg,image/png,image/webp" hidden />
+    <script src="/app.js?v=20261128-3" type="module"></script>
+  </body>
+</html>
